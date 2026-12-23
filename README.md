@@ -27,7 +27,7 @@ You need macOS 15 or newer, on Apple silicon or Intel. New versions appear insid
 
 ## Privacy
 
-No account and no ads. Your scripts and data stay on your Mac. Breeze goes online only to look for a new version, which you can turn off, and to download what you ask for.
+No account and no ads. Your scripts and data stay on your Mac. Breeze goes online only to look for a new version, which you can turn off, to check a Pro key, and to download what you ask for.
 
 ## Feedback
 
