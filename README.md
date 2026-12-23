@@ -23,15 +23,15 @@ You need macOS 15 or newer, on Apple silicon or Intel. New versions appear insid
 - Build charts and copy them into Word
 - Write R Markdown and Quarto documents and turn them into PDF, Word or web pages
 
-**Breeze Pro** (€10, once) adds an AI assistant that runs on your Mac, advanced statistics, finished reports for papers, and a check of your script before you hand it in.
+**Breeze Pro**, coming later, will add an AI assistant that runs on your Mac, advanced statistics, finished reports, and a check of your script before you hand it in. Everything else is free.
 
 ## Privacy
 
-No account and no ads. Your scripts and data stay on your Mac. Breeze goes online only to look for a new version, which you can turn off, to check a Pro key, and to download what you ask for.
+No account and no ads. Your scripts and data stay on your Mac. Breeze goes online only to look for a new version, which you can turn off, and to download what you ask for.
 
 ## Feedback
 
-Found a problem or have an idea? [Tell us](https://masolutions.pages.dev/#feedback), or open an issue here.
+Found a problem or have an idea? [Tell us](https://masolutions-store.pages.dev/#feedback), or open an issue here.
 
 ---
 
