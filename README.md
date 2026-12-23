@@ -1,6 +1,6 @@
 <p align="center"><img src="icon.png" width="112" alt=""></p>
 <h1 align="center">Breeze</h1>
-<p align="center">A calm place to write R on your Mac.<br><a href="https://breeze-r.pages.dev/">Website</a> · <a href="https://github.com/masolutions-apps/breeze/releases/latest/download/Breeze.dmg">Download</a></p>
+<p align="center">A calm place to write R on your Mac.<br><a href="https://masolutions-breeze.pages.dev/">Website</a> · <a href="https://github.com/masolutions-apps/breeze/releases/latest/download/Breeze.dmg">Download</a></p>
 
 ![Breeze with a script, its results and a chart](breeze.webp)
 
