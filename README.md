@@ -4,7 +4,7 @@
 
 ![Breeze with a script, its results and a chart](breeze.webp)
 
-Breeze does the statistics with you, explains the results in plain words, and helps when something goes wrong. It is free, in English and Romanian.
+Breeze does the statistics with you, explains the results in plain words, and helps when something goes wrong. Nearly everything is free, in English and Romanian.
 
 ## Install
 
@@ -21,8 +21,9 @@ You need macOS 15 or newer, on Apple silicon or Intel. New versions appear insid
 - See what went wrong when there is an error, often with a button that fixes it
 - Open, search, sort and edit tables, and look inside lists and models
 - Build charts and copy them into Word
-- Export reports to PDF, Word or the web, with R Markdown and Quarto too
-- Check a script from scratch before you hand it in
+- Write R Markdown and Quarto documents and turn them into PDF, Word or web pages
+
+**Breeze Pro** (€9.50, once) adds an AI assistant that runs on your Mac, advanced statistics, finished reports for papers, and a check of your script before you hand it in.
 
 ## Privacy
 
